@@ -1,0 +1,6 @@
+{
+  "name": "NOORÉ — Luxury Modest Fashion Boutique",
+  "description": "An international luxury modest fashion house offering signature silk abayas, Medina silk hijabs, modest dresses, tailored co-ord sets, and artisan accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
